@@ -2,16 +2,16 @@
 title: "Publications"
 ---
 ::: {.pub-entry}
-### [Human-authored or AI-generated? Humans show limited ability to tell the difference for political content on social media](../files/PVASBS_humaness_pnas.pdf){target="_blank"}
+### [Humans show limited ability to distinguish human-authored and AI-generated political content on social media](https://doi.org/10.1073/pnas.2534309123){target="_blank"}
 ::: {.pub-authors}
 
-Sejin Paik, Tiago Ventura, Rebecca Ansell, Autumn Toney-Wails, Leticia Bode, and Lisa Singh.
+Sejin Paik, Tiago Ventura, Rebecca Ansell, Leticia Bode, Autumn Toney-Wails, and Lisa Singh.
 :::
 ::: {.pub-venue}
-Forthcoming, Proceedings of the National Academy of Sciences (PNAS), 2026
+Proceedings of the National Academy of Sciences (PNAS), 2026
 :::
 ::: {.pub-links}
-[PDF](../files/PVASBS_humaness_pnas.pdf){target="_blank"}
+[PDF](https://doi.org/10.1073/pnas.2534309123){target="_blank"}
 :::
 <details class="pub-abstract-toggle"><summary>Abstract</summary>
 This study employs a set of behavioral experiments to examine how individuals perceive the humanness of social media posts about the 2024 U.S. presidential debate between Kamala Harris and Donald Trump. Posts presented in the experiment were authored either by humans or chatbots, varying the large language model (LLM), the model architecture, the social media platform, and the political personas. Participants judged randomly-paired posts on which they perceived to be AI-generated. We find that human-authored posts were on average perceived as more human-like than AI outputs generated from five of the six LLMs in this study. However, their ability to detect AI is limited. They do so only slightly above chance in human-AI pairs, and this ability weakens for newer LLMs, varies by platform, and reflects partisan bias. Only posts generated with Llama 3.3 scored, on average, higher on perceived humanness than human-authored posts. The social media platform also mattered, with participants distinguishing human from AI on most platforms (YouTube, TikTok, Truth Social), but not on X/Twitter. Incivility and negative emotions are associated with high humanness perceptions, and partisan identity also shaped evaluations, with Republican respondents more likely to view ideologically mis-aligned AI posts as AI-generated.
