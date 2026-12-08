@@ -29,10 +29,10 @@ Recent research has investigated how social media platforms may spread misinform
 :::
 
 ::: {.wip-entry}
-### [Offline partisan segregation exceeds online echo chambers in the United States: Evidence from 1 million American voters](../files/offline_online_segregation.pdf){target="_blank"}
+### [Online echo chambers do not exceed offline partisan segregation in the United States: Evidence from 1 million American voters](../files/offline_online_segregation.pdf){target="_blank"}
 
 ::: {.wip-status}
-Revise & Resubmit, Nature Human Behaviour
+Under review
 :::
 
 ::: {.wip-authors}
@@ -46,7 +46,7 @@ Joint work with Megan Brown, Tiago Ventura, Joshua A. Tucker, Jonathan Nagler.
 - Presented at MPSA and APSA 2023
 
 <details class="pub-abstract-toggle"><summary>Abstract</summary>
-Social media is often blamed for the creation of echo chambers. However, these claims fail to consider the prevalence of offline echo chambers resulting from high levels of geographic partisan segregation in the United States. Our article empirically assesses these online versus offline dynamics by linking a novel dataset of voters' offline geographic partisan segregation extracted from publicly available voter files for 180 million US voters with their online network segregation on Twitter. We investigate offline and online partisan segregation using measures of geographical and online isolation of every matched voter-Twitter user to their co-partisans offline and online. Our results show that while social media users do tend to form politically homogeneous online networks, these levels of partisan sorting are significantly lower than those found in their geographical offline settings. Thus social media is providing users with networks that are more heterogeneous than their offline environments. We also find that Democrats are more ideologically isolated than Republicans in both settings. Our results contribute to the emerging literature on political communication and place the homophily of online networks in a broader context, providing novel evidence on partisan sorting both online and offline.
+Social media is often blamed for the creation of echo chambers. However, these claims fail to consider the prevalence of offline echo chambers resulting from high levels of geographic partisan segregation in the United States. Our article empirically assesses these online versus offline dynamics by linking a novel dataset of voters' offline geographic partisan segregation extracted from publicly available voter files for 180 million US voters with their online network segregation on Twitter. We investigate offline and online partisan segregation using measures of geographical and online isolation of every matched voter-Twitter user to their co-partisans offline and online. Our results show that while social media users do tend to form politically homogeneous online networks, levels of partisan sorting are not substantively higher than those found in their geographical offline setting. If anything, social media provides users with networks that are, on average, more heterogeneous than their offline environments. We also find that Democrats are more ideologically isolated than Republicans in both settings. Our results contribute to the emerging literature on political communication and place the homophily of online networks in a broader context, providing novel evidence on partisan sorting both online and offline.
 </details>
 :::
 
@@ -91,7 +91,7 @@ Joint work with Christopher Barrie, Margaret E. Roberts, Christopher Schwarz, an
 - Presented at APSA 2025
 
 <details class="pub-abstract-toggle"><summary>Abstract</summary>
-What happens to information environments when partisan conflict over information control policies emerges in democracies? While a large literature examines information control under authoritarianism, democratic governments have increasingly intervened in major online platforms. We study a prominent case: Brazil's 2024 national ban on the social media platform X. Using an event-study design, we estimate the causal effects of the ban and examine how partisan identity shaped responses. Drawing on a large sample of politically engaged users and ideal-point estimates of ideology, we find strong partisan asymmetries. Conservative users not aligned with the government were more likely to circumvent the ban, and right-leaning news domains became markedly more prevalent on the platform. We describe this dynamic as a "sorting ratchet": the ban segmented the digital public sphere along partisan lines, with effects that persisted even after restrictions were lifted. When content moderation enforcement becomes a partisan issue, it may deepen polarization and reshape information environments in democratic settings.
+What happens to information environments when partisan conflict over information control policies emerges? While a large literature examines information control under authoritarianism, democratic governments have increasingly intervened in major online platforms. We study a prominent case: Brazil's 2024 national ban on the social media platform X. Using an event-study design and ideal-point estimates for politically engaged users, we find strong partisan asymmetries on users behavior that opened up with partisan conflict before the ban, and peaked once the ban was enforced. Conservative users not aligned with the government were more likely to circumvent the ban, and right-leaning news domains became markedly more prevalent on the platform. We describe this dynamic as a "sorting ratchet": the conflict over the ban segmented the digital public sphere along partisan lines, with effects that persisted even after restrictions were lifted. When content moderation enforcement becomes a partisan issue, it may reshape information environments and deepen polarization in democratic settings.
 </details>
 
 
