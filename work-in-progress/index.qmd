@@ -29,6 +29,22 @@ Recent research has investigated how social media platforms may spread misinform
 :::
 
 ::: {.wip-entry}
+### The Cross-Level Inequality Paradox of AI Chatbot Use for Health Information
+
+::: {.wip-status}
+Revise & Resubmit, Nature Health
+:::
+
+::: {.wip-authors}
+Joint work with Raffael Heiss, Leticia Bode, Elena Engel, Desiree Schmuck, Christian von Sikorski, Ayman Fouda, Brigitte Naderer, Franz Reiter, Ibrahim Bola Gobir, and Rajesh Veeraraghavan.
+:::
+
+<details class="pub-abstract-toggle"><summary>Abstract</summary>
+General-purpose artificial intelligence (AI) chatbots are becoming widely used sources of health information and advice, but their societal implications depend on who adopts them, when users rely on them in place of professional care, and whether they critically evaluate their outputs. Here, we examine these questions in a preregistered cross-national survey of 5,174 adults in Brazil, Germany, India, Nigeria and the United States. Age- and gender-weighted estimates revealed substantial cross-national differences in health-related chatbot adoption, which was higher in Nigeria (87.6%), India (83.2%) and Brazil (81.7%) than in Germany (58.9%) and the United States (54.6%), a pattern consistent with technological leapfrogging. Yet this cross-national pattern coexisted with social stratification within countries: higher education, income and digital health literacy independently predicted adoption. Among chatbot users, greater barriers to healthcare access and, after accounting for trust in healthcare institutions, lower trust in medical professionals were associated with greater reliance on chatbots, consistent with partial substitution for professional care. Higher health literacy independently predicted more frequent verification and critical evaluation of AI-generated health information. Together, these findings reveal a cross-level inequality paradox: AI chatbots may achieve high adoption across diverse national contexts while inequalities in their adoption and critical use persist within populations. AI chatbots may therefore reduce barriers to health information without eliminating inequalities in the capabilities required to use and evaluate that information effectively.
+</details>
+:::
+
+::: {.wip-entry}
 ### [Online echo chambers do not exceed offline partisan segregation in the United States: Evidence from 1 million American voters](../files/offline_online_segregation.pdf){target="_blank"}
 
 ::: {.wip-status}
