@@ -9,24 +9,21 @@
   .quarto-about-trestles { --bio: 16px; }
   div.quarto-about-trestles { padding-top: 1.4rem !important; }
   .quarto-about-trestles .about-entity { flex: 0 0 250px !important; padding-right: 24px !important; font-size: 16px; }
-  .quarto-about-trestles .about-entity .about-image { width: 170px !important; height: 170px !important; margin-bottom: .8rem !important; }
+  .quarto-about-trestles .about-entity .about-image { width: 190px !important; height: 190px !important; margin-bottom: .8rem !important; }
   .quarto-about-trestles .about-entity .title { font-size: 1.6rem; }
   .quarto-about-trestles .about-contents { font-size: var(--bio); line-height: 1.45; }
   .quarto-about-trestles .about-contents h2 { margin-top: 0; margin-bottom: .5rem; font-size: 1.5rem; }
   .quarto-about-trestles .about-contents p,
   .quarto-about-trestles .about-contents ol { margin-bottom: .5rem; }
 }
-@media (min-width: 1200px) and (min-height: 750px) { .quarto-about-trestles { --bio: 16.5px; } }
-@media (min-width: 1200px) and (min-height: 770px) { .quarto-about-trestles { --bio: 17.25px; } }
-@media (min-width: 1200px) and (min-height: 840px) { .quarto-about-trestles { --bio: 18px; } }
-
-/* Home page on wide windows: a wider page, so the bio can be larger and still fit */
-@media (min-width: 1420px) {
-  #quarto-content.page-columns:has(.quarto-about-trestles) { display: block !important; max-width: 1360px; margin: 0 auto !important; padding: 0 !important; }
-  #quarto-content > main.content:has(> .quarto-about-trestles) { max-width: none !important; width: auto !important; }
-  main.content:has(> .quarto-about-trestles) .rmap { max-width: none; }
-  body:has(.quarto-about-trestles) .navbar .navbar-container { max-width: 1360px !important; }
-  .quarto-about-trestles { --bio: 18px; }
+@media (min-width: 1200px) {
+  .quarto-about-trestles { --bio: 16.5px; }
+  .quarto-about-trestles .about-entity { flex-basis: 310px !important; padding-right: 32px !important; }
+  .quarto-about-trestles .about-entity .about-image { width: 240px !important; height: 240px !important; }
+  .quarto-about-trestles .about-contents { padding-left: 32px !important; }
 }
-@media (min-width: 1420px) and (min-height: 785px) { .quarto-about-trestles { --bio: 19px; } }
-@media (min-width: 1420px) and (min-height: 820px) { .quarto-about-trestles { --bio: 20px; } }
+@media (min-width: 1200px) and (min-height: 765px) { .quarto-about-trestles { --bio: 17px; } }
+@media (min-width: 1200px) and (min-height: 786px) { .quarto-about-trestles { --bio: 17.5px; } }
+@media (min-width: 1200px) and (min-height: 805px) { .quarto-about-trestles { --bio: 18px; } }
+@media (min-width: 1280px) and (min-height: 842px) { .quarto-about-trestles { --bio: 19px; } }
+@media (min-width: 1280px) and (min-height: 907px) { .quarto-about-trestles { --bio: 20px; } }

@@ -1,7 +1,7 @@
 ---
 title: "Tiago Ventura"
 subtitle: |
-  Assistant Professor in Computational Social Science
+  Assistant Professor in Computational Social Science\
   McCourt School of Public Policy, Georgetown University
 image: images/profile.jpg
 about:
