@@ -141,6 +141,10 @@ body { margin: 0; background: #fdfdfd; }
 .rmap .card .by { font-size: .95rem; color: #555; }
 .rmap .card .by i { color: #1a4a7a; }
 .rmap .card .sum { font-size: 1rem; }
+/* credit line under the map (written in the two index.qmd pages) */
+.map-credit { margin: .75rem 0 0; text-align: center; font-size: .9rem; color: #666; }
+.map-credit p { margin: 0; }
+.map-credit a { color: inherit; text-decoration: underline; }
 @media (max-width: 640px) {
   .rmap .foot { font-size: .8rem; }
   .rmap .foot button { font-size: .8rem; padding: 2px 7px; }

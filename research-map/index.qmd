@@ -9,8 +9,10 @@ resources:
   - "figures/*"
 ---
 
-This is a visual representation of my research pipeline. It is inspired by [Yiqing Xu](https://yiqingxu.org/){target="_blank"}.
-
 ```{=html}
 <div class="rmap" id="research-map"></div>
 ```
+
+::: {.map-credit}
+This is a visual representation of my research pipeline. It is inspired by [Yiqing Xu](https://yiqingxu.org/){target="_blank"}.
+:::
