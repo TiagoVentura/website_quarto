@@ -19,3 +19,14 @@
 @media (min-width: 1200px) and (min-height: 750px) { .quarto-about-trestles { --bio: 16.5px; } }
 @media (min-width: 1200px) and (min-height: 770px) { .quarto-about-trestles { --bio: 17.25px; } }
 @media (min-width: 1200px) and (min-height: 840px) { .quarto-about-trestles { --bio: 18px; } }
+
+/* Home page on wide windows: a wider page, so the bio can be larger and still fit */
+@media (min-width: 1420px) {
+  #quarto-content.page-columns:has(.quarto-about-trestles) { display: block !important; max-width: 1360px; margin: 0 auto !important; padding: 0 !important; }
+  #quarto-content > main.content:has(> .quarto-about-trestles) { max-width: none !important; width: auto !important; }
+  main.content:has(> .quarto-about-trestles) .rmap { max-width: none; }
+  body:has(.quarto-about-trestles) .navbar .navbar-container { max-width: 1360px !important; }
+  .quarto-about-trestles { --bio: 18px; }
+}
+@media (min-width: 1420px) and (min-height: 785px) { .quarto-about-trestles { --bio: 19px; } }
+@media (min-width: 1420px) and (min-height: 820px) { .quarto-about-trestles { --bio: 20px; } }
