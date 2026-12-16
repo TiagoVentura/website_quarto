@@ -1,1 +1,16 @@
 /* Additional CSS overrides */
+
+/* Home page: keep the bio where it was before the research map was added below it */
+#quarto-content > main.content:has(> .quarto-about-trestles) { margin-top: 0; padding-top: 0; }
+
+/* Home page on computers: compact enough to read the whole bio without scrolling */
+@media (min-width: 992px) {
+  div.quarto-about-trestles { padding-top: 1.4rem !important; }
+  .quarto-about-trestles .about-entity { flex: 0 0 250px !important; padding-right: 24px !important; font-size: 16px; }
+  .quarto-about-trestles .about-entity .about-image { width: 170px !important; height: 170px !important; margin-bottom: .8rem !important; }
+  .quarto-about-trestles .about-entity .title { font-size: 1.6rem; }
+  .quarto-about-trestles .about-contents { font-size: 16px; line-height: 1.45; }
+  .quarto-about-trestles .about-contents h2 { margin-top: 0; margin-bottom: .5rem; font-size: 1.5rem; }
+  .quarto-about-trestles .about-contents p,
+  .quarto-about-trestles .about-contents ol { margin-bottom: .5rem; }
+}

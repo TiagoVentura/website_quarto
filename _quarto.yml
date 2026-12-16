@@ -17,6 +17,8 @@ website:
         href: publications/index.qmd
       - text: "Work in Progress"
         href: work-in-progress/index.qmd
+      - text: "Research Map"
+        href: research-map/index.qmd
       - text: "Teaching"
         href: teaching.qmd
       - text: "CV"

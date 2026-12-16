@@ -1,0 +1,16 @@
+---
+title: "Research Map"
+format:
+  html:
+    css: research-map.css
+    include-after-body: research-map-data.html
+resources:
+  - research-map.js
+  - "figures/*"
+---
+
+This is a visual representation of my research pipeline. It is inspired by [Yiqing Xu](https://yiqingxu.org/){target="_blank"}.
+
+```{=html}
+<div class="rmap" id="research-map"></div>
+```
