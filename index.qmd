@@ -33,7 +33,7 @@ format:
 
 ::: {#about}
 
-I am an Assistant Professor in Computational Social Science at Georgetown University's [McCourt School of Public Policy](https://mccourt.georgetown.edu/).  My work examines the health of the digital information environment and how changes coming from social media platforms, and more recently AI, produce downstream effects on politics. I study these issues using a comparative approach, through large-scale social media data collection and multi-country field and online experiments, with a particular focus on Global South democracies. 
+I am an Assistant Professor in Computational Social Science at Georgetown University's [McCourt School of Public Policy](https://mccourt.georgetown.edu/).  My work examines how changes in the digital information environment coming from social media platforms, and more recently AI, affect politics. I study these issues using a comparative approach, through large-scale social media data collection and multi-country field and online experiments, with a particular focus on Global South democracies. 
 
 This agenda is clustered around three major questions: 
 
