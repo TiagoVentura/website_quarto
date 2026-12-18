@@ -27,3 +27,20 @@
 @media (min-width: 1200px) and (min-height: 805px) { .quarto-about-trestles { --bio: 18px; } }
 @media (min-width: 1280px) and (min-height: 842px) { .quarto-about-trestles { --bio: 18px; --gap: 1.5; } }
 @media (min-width: 1280px) and (min-height: 873px) { .quarto-about-trestles { --bio: 18px; --gap: 1.6; } }
+
+/* Phones: smaller text on every page */
+@media (max-width: 767.98px) {
+  :root { font-size: 15px; }
+}
+
+/* Home page on phones and tablets: smaller photo, link buttons side by side */
+@media (max-width: 991.98px) {
+  div.quarto-about-trestles { padding-top: 1.2rem !important; }
+  div.quarto-about-trestles .about-entity { padding-right: 0; font-size: 15px; }
+  div.quarto-about-trestles .about-entity .about-image { width: 150px !important; height: 150px !important; margin-bottom: .7rem; }
+  div.quarto-about-trestles .about-entity .title { font-size: 1.6rem; margin-bottom: .3rem; }
+  div.quarto-about-trestles .about-entity p { margin-bottom: .6rem; line-height: 1.4; }
+  div.quarto-about-trestles .about-entity .about-links { flex-direction: row; flex-wrap: wrap; column-gap: .5em; row-gap: .6em; width: auto; padding: .2em 0 1.2em; }
+  div.quarto-about-trestles .about-entity .about-link { font-size: .9em; padding: .2em .6em; border-radius: 4px; }
+  div.quarto-about-trestles .about-contents { line-height: 1.5; }
+}

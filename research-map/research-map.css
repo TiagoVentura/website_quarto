@@ -152,4 +152,13 @@ body { margin: 0; background: #fdfdfd; }
   .rmap .row text { font-size: 12.5px; }
   .rmap .tag { font-size: 10.5px; }
   .rmap .tip, .rmap .tick { font-size: 12px; }
+  /* compact paper cards */
+  .rmap .card { padding: 12px 14px; }
+  .rmap .card .top { gap: 12px; }
+  .rmap .card img { width: 84px; max-height: 84px; }
+  .rmap .card .cat { font-size: 12.5px; margin-bottom: 2px; }
+  .rmap .card h3 { font-size: 15.5px; line-height: 1.25; margin-bottom: 4px; }
+  .rmap .card .by { font-size: 13px; line-height: 1.4; }
+  .rmap .card .sum { font-size: 14px; line-height: 1.45; margin: 10px 0 8px; }
+  .rmap .card .go a { font-size: 13px; padding: 1px 8px; }
 }

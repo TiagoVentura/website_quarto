@@ -69,10 +69,12 @@
 
   const years = papers.map(p => p.pos);
   const y0 = Math.min(...years), y1 = Math.max(...years);
+  // the timeline can be shorter on phones than the other views (settings.phone_timeline_height)
+  const timeH = L => (L === NARROW && settings.phone_timeline_height) || L.H;
   function timeScale(L) {
     const left = L === WIDE ? 325 : 24, right = L.W - (L === WIDE ? 42 : 26);
     const top = L === WIDE ? 8 : 4, foot = settings.career ? 84 : 34;
-    const rowH = (L.H - top - foot) / themes.length;
+    const rowH = (timeH(L) - top - foot) / themes.length;
     const step = (right - left) / Math.max(1, y1 - y0);
     return { top, rowH, step, left, right, foot, x: y => left + (y - y0) * step,
              y: t => top + rowH * (t + (L === WIDE ? 0.5 : 0.62)) };
@@ -403,7 +405,7 @@
   const idle = () => open === null && pinned === null;
   let linkLayer, tip, dots = [], leaves = [], tags = [], spokes = [], layers = {}, themed = [];
 
-  const height = () => view === "network" ? NET[L.name].H : view === "mindmap" ? mindLayout(L).H : view === "grid" ? gridScale(L).H : L.H;
+  const height = () => view === "network" ? NET[L.name].H : view === "mindmap" ? mindLayout(L).H : view === "grid" ? gridScale(L).H : view === "time" ? timeH(L) : L.H;
   const positions = () => view === "network" ? L.net.dots : view === "mindmap" ? mindLayout(L).dots
     : view === "grid" ? gridPositions(L) : view === "time" ? timePositions(L) : mapPositions(L);
   // dots whose title is already on screen need no label, and only some views show links
@@ -464,7 +466,7 @@
     const every = y1 - y0 <= 8 ? 1 : L === WIDE ? 2 : 4;
     for (let y = y1; y >= y0; y--) {
       if ((y1 - y) % every === 0)
-        svgEl("text", { class: "tick", x: S.x(y), y: L.H - S.foot + 26 }, timeLayer).textContent = y;
+        svgEl("text", { class: "tick", x: S.x(y), y: timeH(L) - S.foot + 26 }, timeLayer).textContent = y;
     }
 
     // optional career line under the years; each stage covers whole years
@@ -472,7 +474,7 @@
       const from = c.from === undefined ? y0 : Math.max(c.from, y0);
       const to = c.to === undefined ? y1 : Math.min(c.to, y1);
       if (from > to) return;
-      const edge = L.W - S.right, gapX = L === WIDE ? 5 : 3, y = L.H - S.foot + 42;
+      const edge = L.W - S.right, gapX = L === WIDE ? 5 : 3, y = timeH(L) - S.foot + 42;
       const xa = Math.max(S.x(from - 0.5), S.left - edge) + gapX;
       const xb = Math.min(S.x(to + 0.5), L.W) - gapX;
       const g = svgEl("g", { class: "stage-of-career" }, timeLayer);
